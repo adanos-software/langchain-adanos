@@ -14,7 +14,7 @@ authors = [{name = "Adanos", email = "contact@adanos.org"}]
 dependencies = ["adanos>=2.7.0,<3", "langchain-core>=1,<2"]
 
 [project.urls]
-Homepage = "https://adanos.org/"
+Homepage = "https://adanos.com/"
 Documentation = "https://github.com/adanos-software/langchain-adanos#readme"
 Repository = "https://github.com/adanos-software/langchain-adanos"
 Issues = "https://github.com/adanos-software/langchain-adanos/issues"

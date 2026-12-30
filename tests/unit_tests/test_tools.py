@@ -54,7 +54,7 @@ def test_every_operation_uses_official_sdk_route(tool, source, operation):
         path = "/health"
 
     def send(client, request, **kwargs):
-        assert request.url.host == "api.adanos.org"
+        assert request.url.host == "api.adanos.com"
         assert request.url.path == path
         assert request.method == ("POST" if operation == "analyze" else "GET")
         assert request.headers["X-API-Key"] == "test-adanos-key"
