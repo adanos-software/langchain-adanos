@@ -1,7 +1,7 @@
 # LangChain Adanos
 
 Adanos market sentiment research through a LangChain `BaseTool`, maintained by
-[Adanos](https://adanos.org/) and built on the official
+[Adanos](https://adanos.com/) and built on the official
 [Python SDK](https://github.com/adanos-software/adanos-python-sdk).
 
 ## Install
@@ -13,7 +13,7 @@ uv sync
 ```
 
 Adanos is a commercial API with a free plan. Obtain your own key from
-[Adanos](https://adanos.org/) and set `ADANOS_API_KEY` in your environment.
+[Adanos](https://adanos.com/) and set `ADANOS_API_KEY` in your environment.
 Free, Hobby and Professional plan permissions, retention and quotas are enforced
 by the API. Each user retains their own account and limits. No shared key is used.
 
